@@ -1,0 +1,14 @@
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/bin/Debug/net10.0/TaskHub
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/bin/Debug/net10.0/TaskHub.deps.json
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/bin/Debug/net10.0/TaskHub.runtimeconfig.json
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/bin/Debug/net10.0/TaskHub.dll
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/bin/Debug/net10.0/TaskHub.pdb
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/obj/Debug/net10.0/TaskHub.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/obj/Debug/net10.0/TaskHub.AssemblyInfoInputs.cache
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/obj/Debug/net10.0/TaskHub.AssemblyInfo.cs
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/obj/Debug/net10.0/TaskHub.csproj.CoreCompileInputs.cache
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/obj/Debug/net10.0/TaskHub.dll
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/obj/Debug/net10.0/refint/TaskHub.dll
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/obj/Debug/net10.0/TaskHub.pdb
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/obj/Debug/net10.0/TaskHub.genruntimeconfig.cache
+/Users/arseniyx92/Desktop/deepranker/task_c#/Project/obj/Debug/net10.0/ref/TaskHub.dll
